@@ -1,10 +1,10 @@
 navigation:
   showDonationLink: false
 campaigns:
-  - title: Eine halbe Stelle, die viel bewegt
-    intro: Für eine weitere 50%-Jugendreferentenstelle möchten wir die Finanzierung der nächsten zwei Jahre gemeinsam sichern.
-    description: Eine zusätzliche Jugendreferentenstelle schafft mehr Raum für junge Menschen, begleitet Ehrenamtliche und stärkt die Arbeit des EC-Nordbunds. Für die Finanzierung über zwei Jahre werden insgesamt 72.000 Euro benötigt.
-    target: 72000
+  - title: Hier wird gerade entwickelt
+    intro: .
+    description: ""
+    target: 1
     updatedAt: 15.10.2026
     donation:
       bankName: Sparkasse Südholstein
@@ -12,29 +12,30 @@ campaigns:
       bic: NOLADE21SHO
       purpose: Spendenkampagne Jugendreferentenstelle
     contact:
-      name: ''
-      email: ''
-      phone: ''
-      photo: ''
+      name: ""
+      email: ""
+      phone: ""
+      photo: ""
     sources:
       - name: Einzelspenden
-        amount: 13450
-        color: '#e94c65'
+        amount: 0
+        color: "#e94c65"
       - name: VG-Ostergabe
-        amount: 8394
-        color: '#70b4d0'
+        amount: 0
+        color: "#70b4d0"
       - name: EC-Sammelaktionen
-        amount: 7345
-        color: '#8bbf52'
+        amount: 0
+        color: "#8bbf52"
       - name: Spendenseiten
-        amount: 2623
-        color: '#f3ca36'
+        amount: 0
+        color: "#f3ca36"
       - name: Stiftungen
         amount: 0
-        color: '#e97845'
+        color: "#e97845"
 regularDonations:
   title: Regulär spenden
-  description: Mit einer allgemeinen Spende unterstützt du die laufende Kinder- und Jugendarbeit des EC-Nordbunds.
+  description: Mit einer allgemeinen Spende unterstützt du die laufende Kinder-
+    und Jugendarbeit des EC-Nordbunds.
   bankName: Sparkasse Südholstein
   iban: DE47 2305 1030 0510 8336 43
   bic: NOLADE21SHO
