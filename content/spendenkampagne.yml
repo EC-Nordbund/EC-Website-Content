@@ -4,7 +4,24 @@ campaigns:
   - title: Gemeinsam weiterwachsen
     intro: Der EC-Nordbund wächst. Wir brauchen deine Unterstützung, um den nächsten
       Schritt zu finanzieren.
-    description: Wo?
+    description: >
+      Es hat sich viel getan im EC-Nordbund. Mehr Freizeitangebote. Mehr
+      Teilnehmende. Mehr ehrenamtlich Mitarbeitende. Mehr Jugendarbeit vor Ort.
+      Und das alles braucht – mehr Zeit!
+
+
+      Deshalb wollen wir die Teen- und Jugendreferentenstelle für 2 Jahre um 50% aufstocken.
+
+      Damit fördern wir den Wachstumsprozess, der bereits in Gang gekommen ist. 
+
+
+      Denn eins ist klar: Kinder und Jugendliche sind die Zukunft. Wir tragen dazu bei, dass junge Menschen gesehen und gefördert werden. Wir tragen dazu bei, dass junge Menschen trotz aller Krisen Momente der Gemeinschaft und Tiefgründigkeit erleben. Wir tragen dazu bei, dass junge Menschen Jesus kennenlernen und so zum Licht in unserer Gesellschaft werden.
+
+
+      Möchtest du dieses Wachstum unterstützen? Dann kannst du das mit deiner Spende tun.
+
+
+      Diese Spendenkampagne finanziert alle Kosten, die durch die Personalaufstockung entstehen. Das sind Gehälter, Bürokosten, Arbeitsmittel und Fahrtkosten.
     target: 76000
     updatedAt: 15.10.2026
     donation:
@@ -19,10 +36,10 @@ campaigns:
       photo: spendenkampagne/spendenbild.jpg
     sources:
       - name: Einzelspenden
-        amount: 10000
+        amount: 15000
         color: "#ea4c60"
       - name: VG-Ostergabe
-        amount: 15000
+        amount: 10000
         color: "#70b6d4"
       - name: EC-Sammelaktionen
         amount: 7000
