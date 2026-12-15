@@ -21,16 +21,16 @@ campaigns:
         amount: 10000
         color: "#ea4c60"
       - name: VG-Ostergabe
-        amount: 10000
+        amount: 15000
         color: "#70b6d4"
       - name: EC-Sammelaktionen
-        amount: 10000
+        amount: 7000
         color: "#92c355"
       - name: Spendenseiten
-        amount: 10000
+        amount: 780
         color: "#ffd633"
       - name: Stiftungen
-        amount: 10000
+        amount: 3000
         color: "#ea571d"
 regularDonations:
   title: Regulär spenden
