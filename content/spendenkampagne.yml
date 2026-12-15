@@ -1,5 +1,5 @@
 navigation:
-  showDonationLink: false
+  showDonationLink: true
 campaigns:
   - title: Hier wird gerade entwickelt
     intro: .
