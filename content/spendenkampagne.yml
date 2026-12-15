@@ -18,20 +18,20 @@ campaigns:
       photo: spendenkampagne/spendenbild.jpg
     sources:
       - name: Einzelspenden
-        amount: 3000
-        color: "#e94c65"
+        amount: 10000
+        color: "#ea4c60"
       - name: VG-Ostergabe
-        amount: 1500
-        color: "#70b4d0"
+        amount: 10000
+        color: "#70b6d4"
       - name: EC-Sammelaktionen
-        amount: 0
-        color: "#8bbf52"
+        amount: 10000
+        color: "#92c355"
       - name: Spendenseiten
-        amount: 2000
-        color: "#f3ca36"
+        amount: 10000
+        color: "#ffd633"
       - name: Stiftungen
-        amount: 0
-        color: "#e97845"
+        amount: 10000
+        color: "#ea571d"
 regularDonations:
   title: Regulär spenden
   description: Mit einer allgemeinen Spende unterstützt du die laufende Kinder-
