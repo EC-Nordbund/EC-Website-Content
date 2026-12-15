@@ -18,16 +18,16 @@ campaigns:
       photo: ""
     sources:
       - name: Einzelspenden
-        amount: 0
+        amount: 10
         color: "#e94c65"
       - name: VG-Ostergabe
-        amount: 0
+        amount: 5
         color: "#70b4d0"
       - name: EC-Sammelaktionen
         amount: 0
         color: "#8bbf52"
       - name: Spendenseiten
-        amount: 0
+        amount: 7
         color: "#f3ca36"
       - name: Stiftungen
         amount: 0
