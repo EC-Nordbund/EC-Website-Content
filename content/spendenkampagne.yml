@@ -4,18 +4,18 @@ campaigns:
   - title: Gemeinsam weiterwachsen
     intro: .
     description: Wo?
-    target: 1
+    target: 76000
     updatedAt: 15.10.2026
     donation:
       bankName: Sparkasse Südholstein
       iban: DE47 2305 1030 0510 8336 43
       bic: NOLADE21SHO
-      purpose: Spendenkampagne Jugendreferentenstelle
+      purpose: Spende - Aufbruch
     contact:
-      name: ""
-      email: ""
+      name: Simeon Ritter
+      email: kasse@ec-nordbund.de
       phone: ""
-      photo: ""
+      photo: spendenkampagne/spendenbild.jpg
     sources:
       - name: Einzelspenden
         amount: 10
