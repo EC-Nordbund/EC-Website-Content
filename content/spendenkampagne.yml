@@ -2,7 +2,8 @@ navigation:
   showDonationLink: true
 campaigns:
   - title: Gemeinsam weiterwachsen
-    intro: .
+    intro: Der EC-Nordbund wächst. Wir brauchen deine Unterstützung, um den nächsten
+      Schritt zu finanzieren.
     description: Wo?
     target: 76000
     updatedAt: 15.10.2026
