@@ -69,7 +69,7 @@ anmeldung:
 D﻿ie Sommerferien beginnen und somit auch das Teencamp.
 
 G﻿emeinsam wollen wir auch 2027 wieder nach Dänemark fahren und dort eine richtig gute Zeit gemeinsam erleben. Sei es draußen beim Volleyball, Fußball oder in den Hängematten liegen oder drinne beim Kickern, Billiard spielen oder in der Sporthalle. \
-W﻿ie die letzten Jahre auch fahren wir in eine Efterskole, diese liegt in Skelde und somit ganz in der Nähe der Ostsee und unsere gemeinsame Anreise ist dadurch auch nicht so lang.
+W﻿ie die letzten Jahre auch fahren wir in eine Efterskole, diese liegt in Skelde und somit ganz in der Nähe der Ostsee und unsere gemeinsame Anreise mit dem Reisebus ist dadurch auch nicht so lang. 
 
 Neben all der Action und dem Spaß, den wir einplanen wollen wir auch wieder Zeit mit Gott verbringen und ihn (noch) besser kennenlernen und erleben wie er in unseren Leben wirkt.
 
