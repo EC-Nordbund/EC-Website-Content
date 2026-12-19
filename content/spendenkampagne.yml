@@ -3,14 +3,19 @@ navigation:
 campaigns:
   - title: Hier wird gerade entwickelt
     intro: .
+    descriptionTitle: Gemeinsam Jugendarbeit stärken
     description: ""
     target: 1
     updatedAt: 15.10.2026
     donation:
+      recipient: EC-Nordbund
       bankName: Sparkasse Südholstein
       iban: DE47 2305 1030 0510 8336 43
       bic: NOLADE21SHO
       purpose: Spendenkampagne Jugendreferentenstelle
+      infoText: ''
+      qrCode: ''
+      qrText: ''
     contact:
       name: ""
       email: ""
@@ -33,6 +38,7 @@ campaigns:
         amount: 0
         color: "#e97845"
 regularDonations:
+  recipient: EC-Nordbund
   title: Regulär spenden
   description: Mit einer allgemeinen Spende unterstützt du die laufende Kinder-
     und Jugendarbeit des EC-Nordbunds.
@@ -40,3 +46,7 @@ regularDonations:
   iban: DE47 2305 1030 0510 8336 43
   bic: NOLADE21SHO
   purpose: Allgemeine Spende EC-Nordbund
+  infoText: ''
+  qrCode: ''
+  qrText: ''
+  afterQrText: ''
