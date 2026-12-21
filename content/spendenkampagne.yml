@@ -1,52 +1,109 @@
 navigation:
-  showDonationLink: false
+  showDonationLink: true
 campaigns:
-  - title: Hier wird gerade entwickelt
-    intro: .
-    descriptionTitle: Gemeinsam Jugendarbeit stärken
-    description: ""
-    target: 1
-    updatedAt: 15.10.2026
+  - contact:
+      name: Simeon Ritter
+      email: kasse@ec-nordbund.de
+      phone: ""
+      photo: spendenkampagne/spendenbild.jpg
+    intro: D﻿er EC-Nordbund wächst. Wir brauchen deine Unterstützung, um den
+      nächsten Schritt zu finanzieren.
+    updatedAt: 21.12.2026
+    target: 76000
     donation:
       recipient: EC-Nordbund
       bankName: Sparkasse Südholstein
       iban: DE47 2305 1030 0510 8336 43
       bic: NOLADE21SHO
-      purpose: Spendenkampagne Jugendreferentenstelle
-      infoText: ''
-      qrCode: ''
-      qrText: ''
-    contact:
-      name: ""
-      email: ""
-      phone: ""
-      photo: ""
+      purpose: Spende - Aufbruch
+      infoText: Deine Spende ist zweckgebunden und wird nur für dieses Projekt
+        verwendet. Soll eine Spendenbescheinigung ausgestellt werden, bitte die
+        Wohnadresse im Verwendungszweck angeben.
+      qrCode: spendenkampagne/girocode-aufbruch.png
+      qrText: Das ist ein GiroCode, der die Überweisungsdaten automatisch ausfüllt.
+        Scanne ihn mit deiner Banking App und gib nur noch den Spendenbetrag
+        ein.
+    title: Gemeinsam weiterwachsen
     sources:
       - name: Einzelspenden
-        amount: 0
-        color: "#e94c65"
+        amount: 1820
+        color: "#ea4c60"
       - name: VG-Ostergabe
         amount: 0
-        color: "#70b4d0"
+        color: "#70b6d4"
       - name: EC-Sammelaktionen
         amount: 0
-        color: "#8bbf52"
+        color: "#92c355"
       - name: Spendenseiten
         amount: 0
-        color: "#f3ca36"
+        color: "#ffd633"
       - name: Stiftungen
-        amount: 0
-        color: "#e97845"
+        amount: 3000
+        color: "#9184be"
+    descriptionTitle: Worum geht's hier?
+    description: >-
+      E﻿s hat sich viel getan im EC-Nordbund. Mehr Freizeitangebote. Mehr
+      Teilnehmende. Mehr ehrenamtlich Mitarbeitende. Mehr Jugendarbeit vor Ort.
+      Und das alles braucht - mehr Zeit!
+
+
+      D﻿eshalb wollen wir die Teen- und Jugendreferentenstelle für zwei Jahre um 50% aufstocken. Damit fördern wir den Wachstumsprozess, der bereits in Gang gekommen ist.
+
+
+      D﻿enn eins ist klar: Kinder und Jugendliche sind die Zukunft. Wir tragen dazu bei, dass junge Menschen gesehen und gefördert werden. Wir tragen dazu bei, dass junge Menschen trotz aller Krisen, Momente der Gemeinschaft und Tiefgründigkeit erleben. Wir tragen dazu bei, dass junge Menschen Jesus kennenlernen und so zum Licht in unserer Gesellschaft werden.
+
+
+      M﻿öchtest du dieses Wachstum unterstützen? Dann kannst du das mit deiner Spende tun.
+
+
+      D﻿iese Spendenkampagne finanziert alle Kosten, die durch die 50% Personalaufstockung entstehen. Das sind Gehälter, Bürokosten, Arbeitsmittel und Fahrtkosten.
+
+
+      * 3﻿7,50 € finanzieren eine Arbeitsstunde
+
+      * 1﻿50,00 € finanzieren einen Arbeitstag
+
+      * 7﻿50,00 € finanzieren eine Arbeitswoche
+
+
+      V﻿ielen Dank für deinen Beitrag!
 regularDonations:
-  recipient: EC-Nordbund
-  title: Regulär spenden
-  description: Mit einer allgemeinen Spende unterstützt du die laufende Kinder-
-    und Jugendarbeit des EC-Nordbunds.
-  bankName: Sparkasse Südholstein
   iban: DE47 2305 1030 0510 8336 43
+  bankName: Sparkasse Südholstein
+  afterQrText: >-
+    D﻿er EC-Nordbund ist ein gemeinnütziger Verein und finanziert sich aus
+    Spenden und Zuschüssen. Wir nehmen zwar auch Geld mit Freizeitbeiträgen ein,
+    allerdings dürfen wir keine Gewinne erzielen, weshalb nur die anfallenden
+    Kosten gedeckt werden. Eine Spende ermöglicht es uns die Kosten zu decken,
+    die außerhalb von Freizeiten entstehen. Deshalb sind wir auf unsere
+    Unterstützer/innen angewiesen, denn ohne sie könnte der EC-Nordbund nicht
+    bestehen.
+
+
+    N﻿eben einer allgemeinen Spende gibt es aber auch die Möglichkeit, dass deine Spende genau den Bereich finanziert, der dir besonders wichtig ist. Dafür kannst du einen bestimmten Verwendungszweck angeben. Die Spende darf dann nur hierfür verwendet werden. Hier ein paar Tipps für einen guten Verwendungszweck in der Überweisung:
+
+
+    1. E﻿s sollte immer das Wort "Spende" auftauchen, damit klar ist, dass es sich um eine handelt.
+
+    2. G﻿ib bitte deine Wohnadresse an, damit wir dir eine Spendenbescheinigung zuschicken können. Deine Spende an uns ist nämlich steuerlich absetzbar.
+
+    3. D﻿ie sogenannte Zweckbindung gibt an, wofür das Geld verwendet werden muss.
+
+       * "﻿Spende" - lässt uns die Wahl die Mittel so einzusetzen, wie es für den EC-Nordbund am besten ist.
+       * "﻿Spende Freizeiten" - wird nur für die Finanzierung von Freizeiten verwendet. Wir können auswählen bei welcher Freizeit es am meisten gebraucht wird.
+       * "﻿Spende Teencamp" - darf nur für die Finanzierung der Teencamp Freizeiten verwendet werden.
+       * "﻿Spende Teencamp 2027" - darf nur für das Teencamp 2027 verwendet werden.
+
+       J﻿e genauer die Zweckbindung genannt ist, desto eingeschränkter kann deine Spende verwendet werden. Kann der Zweck nicht erfüllt werden, muss die Spende zurückgezahlt werden. Eine allgemeine Spende gibt uns die meiste Flexibilität, trotzdem darfst du den Zweck angeben, der dir besonders am Herzen liegt.
+  qrText: >
+    Das ist ein GiroCode, der die Überweisungsdaten automatisch ausfüllt. Scanne
+    ihn mit deiner Banking App und gib nur noch den Spendenbetrag ein.
+  qrCode: spendenkampagne/girocode-allgemein.png
+  title: Regulär spenden
+  recipient: EC-Nordbund
+  infoText: Soll eine Spendenbescheinigung ausgestellt werden, bitte die
+    Wohnadresse im Verwendungszweck angeben.
   bic: NOLADE21SHO
-  purpose: Allgemeine Spende EC-Nordbund
-  infoText: ''
-  qrCode: ''
-  qrText: ''
-  afterQrText: ''
+  description: Mit einer allgemeinen Spende unterstützt du die laufende Kinder-
+    und Jugendarbeit des EC-Nordbund.
+  purpose: Spende
