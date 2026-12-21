@@ -5,7 +5,7 @@ campaigns:
       name: Simeon Ritter
       email: kasse@ec-nordbund.de
       phone: ""
-      photo: spendenkampagne/spendenbild.jpg
+      photo: spendenkampagne/spendenbild.webp
     intro: D﻿er EC-Nordbund wächst. Wir brauchen deine Unterstützung, um den
       nächsten Schritt zu finanzieren.
     updatedAt: 21.12.2026
@@ -19,7 +19,7 @@ campaigns:
       infoText: Deine Spende ist zweckgebunden und wird nur für dieses Projekt
         verwendet. Soll eine Spendenbescheinigung ausgestellt werden, bitte die
         Wohnadresse im Verwendungszweck angeben.
-      qrCode: spendenkampagne/girocode-aufbruch.png
+      qrCode: spendenkampagne/girocode-aufbruch.webp
       qrText: Das ist ein GiroCode, der die Überweisungsdaten automatisch ausfüllt.
         Scanne ihn mit deiner Banking App und gib nur noch den Spendenbetrag
         ein.
@@ -98,7 +98,7 @@ regularDonations:
   qrText: >
     Das ist ein GiroCode, der die Überweisungsdaten automatisch ausfüllt. Scanne
     ihn mit deiner Banking App und gib nur noch den Spendenbetrag ein.
-  qrCode: spendenkampagne/girocode-allgemein.png
+  qrCode: spendenkampagne/girocode-allgemein.webp
   title: Regulär spenden
   recipient: EC-Nordbund
   infoText: Soll eine Spendenbescheinigung ausgestellt werden, bitte die
