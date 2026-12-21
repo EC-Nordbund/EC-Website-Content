@@ -89,14 +89,12 @@ regularDonations:
 
     3. D﻿ie sogenannte Zweckbindung gibt an, wofür das Geld verwendet werden muss.
 
-
-
        * "﻿Spende" - lässt uns die Wahl die Mittel so einzusetzen, wie es für den EC-Nordbund am besten ist.
        * "﻿Spende Freizeiten" - wird nur für die Finanzierung von Freizeiten verwendet. Wir können auswählen bei welcher Freizeit es am meisten gebraucht wird.
        * "﻿Spende Teencamp" - darf nur für die Finanzierung der Teencamp Freizeiten verwendet werden.
        * "﻿Spende Teencamp 2027" - darf nur für das Teencamp 2027 verwendet werden.
 
-       J﻿e genauer die Zweckbindung genannt ist, desto eingeschränkter kann deine Spende verwendet werden. Kann der Zweck nicht erfüllt werden, muss die Spende zurückgezahlt werden. Eine allgemeine Spende gibt uns die meiste Felxibilität, trotzdem darfst du den Zweck angeben, der dir besonders am Herzen liegt.
+       J﻿e genauer die Zweckbindung genannt ist, desto eingeschränkter kann deine Spende verwendet werden. Kann der Zweck nicht erfüllt werden, muss die Spende zurückgezahlt werden. Eine allgemeine Spende gibt uns die meiste Flexibilität, trotzdem darfst du den Zweck angeben, der dir besonders am Herzen liegt.
   qrText: Das ist ein GiroCode, der die Überweisungsdaten automatisch ausfüllt.
     Scanne ihn mit deiner Banking App und gib nur noch den Spendenbetrag ein.
   qrCode: spendenkampagne/girocode-allgemein.png
