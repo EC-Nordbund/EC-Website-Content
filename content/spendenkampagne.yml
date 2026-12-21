@@ -35,7 +35,7 @@ campaigns:
         amount: 0
         color: "#92c355"
       - name: Spendenseiten
-        amount: 5
+        amount: 0
         color: "#ffd633"
       - name: Stiftungen
         amount: 3000
