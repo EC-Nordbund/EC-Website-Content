@@ -74,28 +74,30 @@ regularDonations:
   iban: DE47 2305 1030 0510 8336 43
   bankName: Sparkasse Südholstein
   afterQrText: >-
-    Der EC-Nordbund ist ein gemeinnütziger Verein und finanziert sich aus
+    D﻿er EC-Nordbund ist ein gemeinnütziger Verein und finanziert sich aus
     Spenden und Zuschüssen. Wir nehmen zwar auch Geld mit Freizeitbeiträgen ein,
     allerdings dürfen wir keine Gewinne erzielen, weshalb nur die anfallenden
     Kosten gedeckt werden. Eine Spende ermöglicht es uns die Kosten zu decken,
-    die außerhalb von Freizeiten entstehen. Deshdalb sind wir auf unsere
+    die außerhalb von Freizeiten entstehen. Deshalb sind wir auf unsere
     Unterstützer/innen angewiesen, denn ohne sie könnte der EC-Nordbund nicht
     bestehen.
 
 
-    Neben einer allgemeinen Spende gibt es aber auch die Möglichkeit, dass deine Spende genau den Bereich finanziert, der dir besonders wichtig ist. Dafür kannst du einen bestimmten Verwendungszweck angeben. Die Spende darf dann nur hierfür verwendet werden. Hier ein paar Tipps für einen guten Verwendungszweck in der Überweisung:
+    N﻿eben einer allgemeinen Spende gibt es aber auch die Möglichkeit, dass deine Spende genau den Bereich finanziert, der dir besonders wichtig ist. Dafür kannst du einen bestimmten Verwendungszweck angeben. Die Spende darf dann nur hierfür verwendet werden. Hier ein paar Tipps für einen guten Verwendungszweck in der Überweisung:
 
 
-    1. Es sollte immer das Wort „Spende“ auftauchen, damit klar ist, dass es sich um eine handelt.
+    1. E﻿s sollte immer das Wort "Spende" auftauchen, damit klar ist, dass es sich um eine handelt.
 
-    2. Gib bitte deine Wohnadresse an, damit wir dir eine Spendenbescheinigung zuschicken können. Deine Spende an uns ist nämlich steuerlich absetzbar.
+    2. G﻿ib bitte deine Wohnadresse an, damit wir dir eine Spendenbescheinigung zuschicken können. Deine Spende an uns ist nämlich steuerlich absetzbar.
 
-    3. Die sogenannte Zweckbindung gibt an, wofür das Geld verwendet werden muss.\
-       •	„Spende“ – lässt uns die Wahl die Mittel so einzusetzen, wie es für den EC-Nordbund am besten ist.\
-       •	„Spende Freizeiten“ – wird nur für die Finanzierung von Freizeiten verwendet. Wir können auswählen bei welcher Freizeit es am meisten gebraucht wird.\
-       •	„Spende Teencamp“ – darf nur für die Finanzierung der Teencamp Freizeiten verwendet werden.\
-       •	„Spende Teencamp 2027“ – darf nur für das Teencamp 2027 verwendet werden. \
-       Je genauer die Zweckbindung genannt ist, desto eingeschränkter kann deine Spende verwendet werden. Kann der Zweck nicht erfüllt werden, muss die Spende zurückgezahlt werden. Eine allgemeine Spende gibt uns die meiste Flexibilität, trotzdem darfst du den Zweck angeben, der dir besonders am Herzen liegt.
+    3. D﻿ie sogenannte Zweckbindung gibt an, wofür das Geld verwendet werden muss.
+
+       * "﻿Spende" - lässt uns die Wahl die Mittel so einzusetzen, wie es für den EC-Nordbund am besten ist.
+       * "﻿Spende Freizeiten" - wird nur für die Finanzierung von Freizeiten verwendet. Wir können auswählen bei welcher Freizeit es am meisten gebraucht wird.
+       * "﻿Spende Teencamp" - darf nur für die Finanzierung der Teencamp Freizeiten verwendet werden.
+       * "﻿Spende Teencamp 2027" - darf nur für das Teencamp 2027 verwendet werden.
+
+       J﻿e genauer die Zweckbindung genannt ist, desto eingeschränkter kann deine Spende verwendet werden. Kann der Zweck nicht erfüllt werden, muss die Spende zurückgezahlt werden. Eine allgemeine Spende gibt uns die meiste Felxibilität, trotzdem darfst du den Zweck angeben, der dir besonders am Herzen liegt.
   qrText: Das ist ein GiroCode, der die Überweisungsdaten automatisch ausfüllt.
     Scanne ihn mit deiner Banking App und gib nur noch den Spendenbetrag ein.
   qrCode: spendenkampagne/girocode-allgemein.png
