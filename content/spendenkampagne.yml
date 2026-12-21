@@ -95,8 +95,9 @@ regularDonations:
        * "﻿Spende Teencamp 2027" - darf nur für das Teencamp 2027 verwendet werden.
 
        J﻿e genauer die Zweckbindung genannt ist, desto eingeschränkter kann deine Spende verwendet werden. Kann der Zweck nicht erfüllt werden, muss die Spende zurückgezahlt werden. Eine allgemeine Spende gibt uns die meiste Flexibilität, trotzdem darfst du den Zweck angeben, der dir besonders am Herzen liegt.
-  qrText: Das ist ein GiroCode, der die Überweisungsdaten automatisch ausfüllt.
-    Scanne ihn mit deiner Banking App und gib nur noch den Spendenbetrag ein.
+  qrText: >
+    Das ist ein GiroCode, der die Überweisungsdaten automatisch ausfüllt. Scanne
+    ihn mit deiner Banking App und gib nur noch den Spendenbetrag ein.
   qrCode: spendenkampagne/girocode-allgemein.png
   title: Regulär spenden
   recipient: EC-Nordbund
