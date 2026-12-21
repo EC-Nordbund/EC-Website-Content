@@ -20,9 +20,10 @@ campaigns:
         verwendet. Soll eine Spendenbescheinigung ausgestellt werden, bitte die
         Wohnadresse im Verwendungszweck angeben.
       qrCode: spendenkampagne/girocode-aufbruch.webp
-      qrText: Das ist ein GiroCode, der die Überweisungsdaten automatisch ausfüllt.
-        Scanne ihn mit deiner Banking App und gib nur noch den Spendenbetrag
-        ein.
+      qrText: |-
+        Das ist ein GiroCode, der die Überweisungsdaten \
+        automatisch ausfüllt. Scanne ihn mit deiner \
+        Banking App und gib nur noch den Spendenbetrag ein.
     title: Gemeinsam weiterwachsen
     sources:
       - name: Einzelspenden
