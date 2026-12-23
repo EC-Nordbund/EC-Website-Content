@@ -25,15 +25,8 @@ warteliste:
   allgemein: false
   männlich: false
   weiblich: false
-anzahlung: 70
-preise:
-  - label: Frühbucher
-    preis: 340
-    ende: 2026-05-31
-  - label: Normal
-    preis: 370
-    begin: 2026-06-01
-    ende: ""
+anzahlung: ""
+preise: []
 anmeldung:
   hatErlaubnisBoot: false
   hatErlaubnisFahrrad: false
@@ -44,25 +37,25 @@ anmeldung:
   hatErlaubnisKlettern: false
   jahrgangMax: 2019
   hatFahrgemeinschaft: true
-  visible: true
+  visible: false
   hatEssen: true
-  startAt: 2026-04-19T15:00:00+02:00
+  startAt: 2027-03-14T15:00:00+01:00
   hatGesundheit: true
   disabled: false
   jahrgangMin: 2014
 ---
 ## Hufeklappern, Pferdetraben, Springen über Wassergraben
 
-Es geht wieder los! Auch 2026 wollen wir 5 ganz besondere Tage auf Hof Kirchhorst mit euch verbringen, gemeinsam den Hof und die Natur erkunden, lustige Spiele spielen und mehr über Jesus lernen.
+Es geht wieder los! Auch 2027 wollen wir 5 ganz besondere Tage auf Hof Kirchhorst mit euch verbringen, gemeinsam den Hof und die Natur erkunden, lustige Spiele spielen und mehr über Jesus lernen.
 
 Der Reitspaß kommt natürlich auch nicht zu kurz. Ob bei der Pflege der vielen süßen Ponys oder der täglichen Reitstunde - auf Hof Kirchhorst wartet eine Woche voller Abenteuer auf euch!
 
 Für die Freizeit sind keine Vorkenntnisse im Reiten erforderlich. Die Reitstunden werden von der ausgebildeten Reitlehrerin des Hofes gestaltet und beinhalten grundsätzliche Reiteinheiten, Pferdespiele wie Ringreiten und bei gutem Wetter werden wir die Reithalle auch einmal verlassen ...
 
-Dieses Jahr ist die Freizeit für alle Mädchen der Jahrgänge 2013-2018. Also: ladet fleißig eure Freundinnen ein und seid bei 5 Tagen purem Pferdefieber dabei.
+Dieses Jahr ist die Freizeit für alle Mädchen der Jahrgänge 2014-2019. Also: ladet fleißig eure Freundinnen ein und seid bei 5 Tagen purem Pferdefieber dabei.
 
 > **Wichtig:**
 > Auf dem Hof stehen uns ausschließlich Ponys zur Verfügung. (Ponys sind im Gegensatz zu Großpferden kleiner als 1,48m) - darum hat der Reiterhof eine Gewichtsgrenze von 55kg festgelegt, weil die Ponys sonst Rückenschmerzen bekommen. Wir bitten euch bei der Anmeldung diese Hofvorgabe zu beachten.
 >
 > **Besonderer Hinweis:**
-> Wir bitten den/die Erziehungsberechtigte/n, ihr Kind aus dem Jahrgang 2013 nicht anzumelden, wenn es im Jahr 2026 bereits an einer Teenager-Freizeit (PfingstCamp oder TeenCamp) teilnimmt.
+> Wir bitten den/die Erziehungsberechtigte/n, ihr Kind aus dem Jahrgang 2014 nicht anzumelden, wenn es im Jahr 2027 bereits an einer Teenager-Freizeit (PfingstCamp oder TeenCamp) teilnimmt.
