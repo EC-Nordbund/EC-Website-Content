@@ -27,7 +27,7 @@ campaigns:
     title: Gemeinsam weiterwachsen
     sources:
       - name: Einzelspenden
-        amount: 1820
+        amount: 1950
         color: "#ea4c60"
       - name: VG-Ostergabe
         amount: 0
