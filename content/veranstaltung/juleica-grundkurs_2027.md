@@ -1,7 +1,7 @@
 ---
 veranstaltungsID: 542
 title: Juleica-Grundkurs 2027
-begin: 2027-10-10
+begin: 2027-10-09
 ende: 2027-10-16
 description: "Deine Grund-Ausbildung für die Mitarbeit in Kinder- und
   Jugendgruppen und auf Freizeiten. "
@@ -27,18 +27,7 @@ warteliste:
   männlich: false
   weiblich: false
 anzahlung: 0
-preise:
-  - label: Frühbucher
-    begin: 2026-04-19
-    ende: 2026-05-31
-    preis: 310
-  - label: Normal
-    begin: 2026-06-01
-    ende: 2026-08-21
-    preis: 340
-  - label: Last-Minute
-    begin: 2026-08-22
-    preis: 370
+preise: []
 anmeldung:
   hatErlaubnisBoot: true
   hatErlaubnisFahrrad: true
@@ -49,7 +38,7 @@ anmeldung:
   hatFahrgemeinschaft: true
   visible: true
   hatEssen: true
-  startAt: 2026-04-19T15:00:00+02:00
+  startAt: 2027-03-14T15:00:00+01:00
   hatGesundheit: true
   disabled: false
 ---
