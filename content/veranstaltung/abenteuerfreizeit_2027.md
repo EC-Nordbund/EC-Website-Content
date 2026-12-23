@@ -1,5 +1,9 @@
 ---
 veranstaltungsID: 540
+verwaltung:
+  briefID: 2
+  kurzBezeichnung: AF
+  anzahlPlaetzeWeiblich: 0
 title: Abenteuerfreizeit 2027
 begin: 2027-10-11
 ende: 2027-10-15
@@ -25,18 +29,8 @@ warteliste:
   allgemein: false
   männlich: false
   weiblich: false
-anzahlung: 20
-preise:
-  - label: Frühbucher
-    ende: 2026-05-31
-    preis: 120
-  - label: Normal
-    preis: 132
-    begin: 2026-06-01
-    ende: 2026-08-21
-  - label: Last-Minute
-    begin: 2026-08-22
-    preis: 145
+anzahlung: ""
+preise: []
 anmeldung:
   hatErlaubnisBoot: false
   hatErlaubnisFahrrad: false
@@ -48,7 +42,7 @@ anmeldung:
   hatFahrgemeinschaft: true
   visible: true
   hatEssen: true
-  startAt: 2026-04-19T15:00:00+02:00
+  startAt: 2027-03-14T15:00:00+01:00
   hatGesundheit: true
   disabled: false
   jahrgangMin: 2014
