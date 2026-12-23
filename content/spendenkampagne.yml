@@ -8,7 +8,7 @@ campaigns:
       photo: spendenkampagne/spendenbild-ausschnitt2.jpg
     intro: D﻿er EC-Nordbund wächst. Wir brauchen deine Unterstützung, um den
       nächsten Schritt zu finanzieren.
-    updatedAt: 21.12.2026
+    updatedAt: 23.12.2026
     target: 76000
     donation:
       recipient: EC-Nordbund
@@ -27,7 +27,7 @@ campaigns:
     title: Gemeinsam weiterwachsen
     sources:
       - name: Einzelspenden
-        amount: 1820
+        amount: 1950
         color: "#ea4c60"
       - name: VG-Ostergabe
         amount: 0
