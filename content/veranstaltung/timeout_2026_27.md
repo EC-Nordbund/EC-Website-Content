@@ -70,7 +70,7 @@ anmeldung:
   hatEssen: true
   startAt: 2026-09-20T15:00:00+02:00
   hatGesundheit: true
-  disabled: true
+  disabled: false
 ---
 Komm mit, wenn es am Ende des Jahres auf die schöne Insel Rømø geht.
 
@@ -84,4 +84,6 @@ Plan dir diese besondere Zeit im Jahr ein und komm mit nach Rømø, um gemeinsam
 *Wir möchten nun mit der Time Out Jugendlichen ab 16 Jahren die Möglichkeit geben, eine Silvesterfreizeit zu erleben und gleichzeitig Erwachsenen eine Freizeit anbieten, die sich stärker an junge Erwachsene richtet.
 Wer mit bspw. 22 Jahren gerne gemeinsam mit seinen Freunden unter 20 Jahren unterwegs sein möchte, ist bei der Time Out herzlich willkommen. Wer lieber ausschließlich mit Erwachsenen unterwegs sein möchte, findet in der Recharge die passende Freizeit.* 
 
-*Da die beiden Häuser nah beieinander liegen, können problemlos freizeitübergreifend Fahrgemeinschaftengebildet werden.*
+*Da die beiden Häuser nah beieinander liegen, können problemlos freizeitübergreifend Fahrgemeinschaftengebildet werden.*\
+\
+**W﻿ICHTIG: Bei einer Anmeldung ab dem 23.12. um 18:00 Uhr bitte Rücksprache mit Kirke Husberg halten, damit möglichst schnell geklärt werden kann, ob es organisatorisch noch möglich ist, den Platz zu besetzen.**
