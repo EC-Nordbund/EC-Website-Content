@@ -70,7 +70,7 @@ anmeldung:
   hatEssen: true
   startAt: 2026-09-20T15:00:00+02:00
   hatGesundheit: true
-  disabled: true
+  disabled: false
 ---
 Komm mit, wenn es am Ende des Jahres auf die schöne Insel Rømø geht.
 
