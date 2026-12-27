@@ -55,7 +55,7 @@ anmeldung:
   hatFreizeitleitung: false
   hatErlaubnisKlettern: false
   hatFahrgemeinschaft: true
-  visible: true
+  visible: false
   hatEssen: true
   startAt: 2026-09-20T15:00:00+02:00
   hatGesundheit: true
